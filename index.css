@@ -1,0 +1,21 @@
+ .u-section-1 {
+  background-image: url("images/photo-1474511320723-9a56873867b5.jpeg");
+}
+
+.u-section-1 .u-sheet-1 {
+  min-height: 687px;
+}
+
+.u-section-1 .u-text-1 {
+  margin: 69px 136px 60px auto;
+}
+
+@media (max-width: 575px) {
+  .u-section-1 .u-sheet-1 {
+    min-height: 613px;
+  }
+
+  .u-section-1 .u-text-1 {
+    margin-right: 86px;
+  }
+}
